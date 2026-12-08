@@ -8,11 +8,26 @@ Integration & API Security: Hardening webhooks, implementing secure credential s
 Governance & Risk Frameworks: Applying the NIST CSF 2.0 framework to assess posture and design practical remediation roadmaps.
 Security Operations & Analysis: Analyzing system telemetry, investigating alerts, and documenting incident containment.
 
-Active Studies & Goals
-In Progress: CompTIA Security+, CompTIA CySA+
-Long-Term Target: CISSP
-Hands-on Platforms: Training Labs VM, TryHackMe, Blue Team Labs Online
+## Certifications & Professional Development
 
+**Certifications**
+- CompTIA Security+ — Certified
+
+**Current Career Focus**
+- SOC Analyst (Tier 1)
+- Security Operations & Incident Investigation
+- Blue Team Operations
+
+**Next Development Goals**
+- BS IT (Univerity of Phoenix-Online; Expected Graduation Date: 05/2028)
+- CompTIA CySA+
+- SIEM Administration and Analysis
+- Threat Detection and Investigation
+
+**Hands-on Platforms**
+- TryHackMe
+- VirtualBox Home Lab
+- Blue Team Labs Online
 ---
 
 Portfolio Roadmap
