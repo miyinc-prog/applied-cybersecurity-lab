@@ -25,7 +25,7 @@ Building and documenting virtualized environments, security monitoring tools, sy
 
 Documenting simulated security incidents, investigative methods, evidence analysis, and recommended response actions.
 
-[Explore SOC Investigations](https://github.com/miyinc-prog/applied-cybersecurity-lab/blob/main/soc-investigations/README.md)
+[Explore SOC Investigations](https://portfolio.insurgent-os.io/soc-investigations/)
 
 ### Application & API Security
 
