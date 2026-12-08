@@ -19,13 +19,13 @@ I hold the **CompTIA Security+ certification** and am currently focused on devel
 
 Building and documenting virtualized environments, security monitoring tools, system logging, and defensive security configurations.
 
-[Explore Home Lab Documentation](https://github.com/miyinc-prog/applied-cybersecurity-lab/tree/main/home-lab)
+[Explore Home Lab Documentation](https://github.com/miyinc-prog/applied-cybersecurity-lab/blob/main/home-lab/README.md)
 
 ### SOC Investigations & Threat Analysis
 
 Documenting simulated security incidents, investigative methods, evidence analysis, and recommended response actions.
 
-[Explore SOC Investigations](https://github.com/miyinc-prog/applied-cybersecurity-lab/tree/main/soc-investigations)
+[Explore SOC Investigations](https://github.com/miyinc-prog/applied-cybersecurity-lab/blob/main/soc-investigations/README.md)
 
 ### Application & API Security
 
