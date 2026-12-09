@@ -1,3 +1,8 @@
+---
+title: Independent VM Lab Build
+permalink: /home-lab/projects/vm-lab-build/
+---
+
 # Cybersecurity Home Lab Report
 
 **Project Title:** Independent VM Lab Build (Training Labs)  
