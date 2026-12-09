@@ -1,3 +1,8 @@
+---
+title: Packet Inspection with Wireshark
+permalink: /home-lab/projects/wireshark-packet-inspection/
+---
+
 # Cybersecurity Home Lab Report
 
 **Project Title:** Packet Inspection (Wireshark)  
