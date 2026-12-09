@@ -1,3 +1,8 @@
+---
+title: Active Network Reconnaissance with Nmap
+permalink: /home-lab/projects/network-reconnaissance-nmap/
+---
+
 # Cybersecurity Home Lab Report
 
 **Project Title:** Active Network Reconnaissance (Nmap)  
