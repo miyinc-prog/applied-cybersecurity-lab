@@ -24,6 +24,25 @@ My lab environment uses virtualization to create isolated systems for cybersecur
 
 ## Lab Projects
 
+## Independent VM Lab Build
+
+**Status:** Completed
+
+**Focus:** Virtualization, Lab Infrastructure, and Network Connectivity
+
+Designed and configured an independent virtual cybersecurity training environment using Oracle VirtualBox and Kali Linux. Established VPN connectivity, installed cybersecurity tools, and resolved configuration issues to create a functional environment for hands-on security exercises.
+
+**Skills Demonstrated:**
+- Virtual machine deployment and configuration
+- Linux environment configuration
+- VPN connectivity
+- Cybersecurity tool installation
+- Technical troubleshooting
+
+[View Full Lab Report](/home-lab/projects/vm-lab-build/)
+
+---
+
 ### Windows Security Logging
 
 Exploring Windows security events, system activity, and event logging to understand how endpoint activity can be monitored and investigated.
