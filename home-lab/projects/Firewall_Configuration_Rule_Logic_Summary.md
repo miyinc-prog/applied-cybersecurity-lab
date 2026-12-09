@@ -1,3 +1,8 @@
+---
+title: Firewall Configuration and Rule Logic
+permalink: /home-lab/projects/firewall-configuration/
+---
+
 # Cybersecurity Home Lab Report
 
 **Project Title:** Firewall Configuration & Rule Logic (Pre Security: Firewalls)  
