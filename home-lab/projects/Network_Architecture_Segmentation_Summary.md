@@ -1,3 +1,8 @@
+---
+title: Network Architecture and Segmentation
+permalink: /home-lab/projects/network-segmentation/
+---
+
 # Cybersecurity Home Lab Report
 
 **Project Title:** Network Architecture & Segmentation (Pre Security: Intro to LAN)  
