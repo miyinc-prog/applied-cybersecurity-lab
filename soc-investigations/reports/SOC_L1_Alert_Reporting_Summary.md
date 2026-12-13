@@ -68,9 +68,11 @@ Completed the **SOC L1 Alert Reporting** lab on TryHackMe (Easy, 1 hour). Using 
 
 ## Evidence \& Supporting Materials
 
-* `SOC\_L1\_Alert\_Reporting\_Lab.png`
-* `SOC\_L1\_Alert\_Reporting\_Lab\_details.png`
-* `template\_SOC\_Investigation\_Report.txt`
+## Evidence of Completion
+
+This training exercise was completed through TryHackMe.
+
+Supporting completion records are retained privately to respect platform content-sharing policies. This report documents my learning outcomes and acquired competencies without reproducing proprietary training materials, challenge answers, or solutions.
 
 
 
