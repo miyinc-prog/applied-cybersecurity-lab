@@ -14,7 +14,12 @@ Each case study examines the business problem, technical architecture, implement
 
 Applied AI development, modular application architecture, AI agent orchestration, structured data processing, and cross-platform integration.
 
-*Case study forthcoming.*
+**Implementation status:** Implemented application workflows with retained execution evidence.
+
+**Technologies:** Python, JupyterLab, OpenAI API, Make.com, Airtable, JSON, Markdown.
+
+[View Insurgent OS Prime Engineering Case Study](https://portfolio.insurgent-os.io/professional-projects/insurgent-os-prime/)
+
 
 ### LSTR & PRSPT
 
