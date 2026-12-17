@@ -23,9 +23,14 @@ Applied AI development, modular application architecture, AI agent orchestration
 
 ### LSTR & PRSPT
 
-Business process automation, database integration, contact management, conditional routing, and event-driven workflows.
+Business process automation, operational intelligence, centralized database management, event-driven workflows, and cross-platform systems integration.
 
-*Case study forthcoming.*
+**Implementation status:** Implemented and operational in the original versions.
+
+**Technologies:** Make.com, Airtable, Webhooks, Gmail, Cloudflare Stream, Systeme.io, HTML.
+
+[View LSTR & PRSPT Engineering Case Study](https://portfolio.insurgent-os.io/professional-projects/lstr-prspt/)
+
 
 ### Miguel V2
 
