@@ -65,6 +65,7 @@ This portfolio documents my professional development projects, technical impleme
 Cybersecurity operations competencies are supported by certification, academic training, and practical lab investigations.
 
 ## Professional Technology Projects
+[Explore Professional Technology Projects](https://portfolio.insurgent-os.io/professional-projects/)
 
 The following projects represent my professional technology development experience. Detailed case studies, architecture diagrams, and sanitized technical evidence are being added to this portfolio.
 
