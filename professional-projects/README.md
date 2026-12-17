@@ -1,0 +1,56 @@
+# Professional Technology Projects
+
+[Return to Portfolio Homepage](https://portfolio.insurgent-os.io/)
+
+## Overview
+
+This section documents my professional experience in applied AI development, application architecture, systems integration, workflow automation, data processing, and technical solutions consulting.
+
+Each case study examines the business problem, technical architecture, implementation, engineering decisions, security considerations, and demonstrable results.
+
+## Project Case Studies
+
+### Insurgent OS Prime
+
+Applied AI development, modular application architecture, AI agent orchestration, structured data processing, and cross-platform integration.
+
+*Case study forthcoming.*
+
+### LSTR & PRSPT
+
+Business process automation, database integration, contact management, conditional routing, and event-driven workflows.
+
+*Case study forthcoming.*
+
+### Miguel V2
+
+AI-enabled assessment workflows, structured outputs, validation, and conditional processing.
+
+*Documentation forthcoming.*
+
+### JSON Lead Engine
+
+Python-based data processing, normalization, deduplication, and structured data export.
+
+*Documentation forthcoming.*
+
+### Content Dojo
+
+Experimental application prototype exploring document extraction, prompt assembly, and AI-assisted content workflows.
+
+*Documentation forthcoming.*
+
+## Documentation Standards
+
+Project documentation distinguishes between:
+
+- Operational functionality
+- Implemented functionality
+- Experimental prototypes
+- Planned functionality
+
+Technical claims are supported by available implementation evidence. Published materials are sanitized to protect proprietary information, credentials, and sensitive business data.
+
+---
+
+[Return to Portfolio Homepage](https://portfolio.insurgent-os.io/)
