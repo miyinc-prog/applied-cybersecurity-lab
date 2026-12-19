@@ -42,9 +42,13 @@ AI-powered business intelligence, diagnostic routing, personalized report genera
 
 ### JSON Lead Engine
 
-Python-based data processing, normalization, deduplication, and structured data export.
+[JSON Lead Engine](/professional-projects/json-lead-engine/)
 
-*Documentation forthcoming.*
+AI-assisted data processing, ETL automation, data cleansing,
+validation, deduplication and CRM-compatible dataset generation.
+
+**Technologies:** Python, Pandas, OpenAI API, JSON, Regular
+Expressions, CSV, Jupyter Notebook and Airtable.
 
 ### Content Dojo
 
