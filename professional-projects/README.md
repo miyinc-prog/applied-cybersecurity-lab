@@ -34,9 +34,11 @@ Business process automation, operational intelligence, centralized database mana
 
 ### Miguel V2
 
-AI-enabled assessment workflows, structured outputs, validation, and conditional processing.
+### [Miguel V2](/professional-projects/miguel-v2/)
 
-*Documentation forthcoming.*
+AI-powered business intelligence, diagnostic routing, personalized report generation and workflow automation.
+
+**Technologies:** OpenAI API, Python, JavaScript, Make.com, Airtable, JSON, REST APIs and automated document generation.
 
 ### JSON Lead Engine
 
