@@ -34,7 +34,7 @@ Business process automation, operational intelligence, centralized database mana
 
 ### Miguel V2
 
-### [Miguel V2](/professional-projects/miguel-v2/)
+[Miguel V2](/professional-projects/miguel-v2/)
 
 AI-powered business intelligence, diagnostic routing, personalized report generation and workflow automation.
 
