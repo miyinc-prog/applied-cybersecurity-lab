@@ -52,9 +52,13 @@ Expressions, CSV, Jupyter Notebook and Airtable.
 
 ### Content Dojo
 
-Experimental application prototype exploring document extraction, prompt assembly, and AI-assisted content workflows.
+[Content Dojo](/professional-projects/content-dojo/)
 
-*Documentation forthcoming.*
+Content orchestration, document processing, AI-assisted
+page design and automated content asset generation.
+
+**Technologies:** Python, Jupyter Notebook, OpenAI API,
+PyPDF, python-docx, HTML, CSS, Markdown and JSON-LD.
 
 ## Documentation Standards
 
