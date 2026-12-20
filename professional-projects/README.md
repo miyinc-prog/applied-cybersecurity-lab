@@ -34,15 +34,14 @@ Business process automation, operational intelligence, centralized database mana
 
 ### Miguel V2
 
-[Miguel V2](/professional-projects/miguel-v2/)
-
 AI-powered business intelligence, diagnostic routing, personalized report generation and workflow automation.
 
 **Technologies:** OpenAI API, Python, JavaScript, Make.com, Airtable, JSON, REST APIs and automated document generation.
 
-### JSON Lead Engine
+[View Miguel V2 Case Study](/professional-projects/miguel-v2/)
 
-[JSON Lead Engine](/professional-projects/json-lead-engine/)
+
+### JSON Lead Engine
 
 AI-assisted data processing, ETL automation, data cleansing,
 validation, deduplication and CRM-compatible dataset generation.
@@ -50,15 +49,30 @@ validation, deduplication and CRM-compatible dataset generation.
 **Technologies:** Python, Pandas, OpenAI API, JSON, Regular
 Expressions, CSV, Jupyter Notebook and Airtable.
 
-### Content Dojo
+[View JSON Lead Engine Case Study](/professional-projects/json-lead-engine/)
 
-[Content Dojo](/professional-projects/content-dojo/)
+### Content Dojo
 
 Content orchestration, document processing, AI-assisted
 page design and automated content asset generation.
 
 **Technologies:** Python, Jupyter Notebook, OpenAI API,
 PyPDF, python-docx, HTML, CSS, Markdown and JSON-LD.
+
+[View Content Dojo Case Study](/professional-projects/content-dojo/)
+
+### Application Security
+
+Practical application security experience spanning identity
+management, API security, webhook protection, payment gateway
+integration and operational troubleshooting.
+
+[Application Security & Architecture](/professional-projects/application-security-architecture/)
+
+**Competencies:** IAM, MFA, RBAC, OAuth 2.0, REST APIs,
+Cloudflare, DNS, SSL/TLS, database security and application
+log analysis.
+
 
 ## Documentation Standards
 
